@@ -1,7 +1,6 @@
 First flash latest uboot image. Reset the environment to default.
 
 `bubt`
-
 `reset`
 `env default -a`
 `saveenv`
